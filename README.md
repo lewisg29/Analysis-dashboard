@@ -74,3 +74,4 @@ export default defineConfig([
 
 ```
 # Analysis-dashboard
+This interactive analytics dashboard provides Phicil-itate Change with real-time visual insights into client call dynamics and operational performance. Built with React, TypeScript, and Material UI, it categorizes incoming call volumes by color tags to easily identify distinct caller needs and urgency levels. The platform tracks weekly call volume trends, monitors average call durations, and isolates early drop-offs within 30 to 60 seconds to help optimize support operations. By transforming raw communication metrics into clear chart visualizations, the dashboard empowers the team to make data-driven decisions and improve overall caller retention.
