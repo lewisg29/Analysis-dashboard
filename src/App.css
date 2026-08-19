@@ -1,0 +1,260 @@
+.dashboard-shell {
+  min-height: 100vh;
+  color: #172126;
+}
+
+.dashboard-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 390px);
+  gap: 28px;
+  align-items: stretch;
+  padding: 40px clamp(18px, 4vw, 56px) 26px;
+  background:
+    linear-gradient(135deg, rgba(28, 107, 122, 0.94), rgba(18, 75, 86, 0.88)),
+    url('/src/assets/hero.png') center / cover;
+  color: #ffffff;
+}
+
+.hero-copy {
+  justify-content: center;
+  max-width: 920px;
+}
+
+.hero-copy .MuiTypography-root {
+  color: #ffffff;
+}
+
+.hero-lede {
+  max-width: 720px;
+  color: rgba(255, 255, 255, 0.86);
+  font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+.hero-chip {
+  width: max-content;
+  max-width: 100%;
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.hero-chip .MuiChip-icon {
+  color: #ffffff;
+}
+
+.hero-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-height: 270px;
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  background: rgba(255, 255, 255, 0.9);
+  color: #172126;
+}
+
+.hero-panel .MuiTypography-overline {
+  color: #617079;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+.hero-panel .MuiTypography-h3 {
+  font-size: clamp(2.25rem, 5vw, 4rem);
+}
+
+.hero-panel .MuiTypography-body2 {
+  color: #52636c;
+}
+
+.hero-panel-icon {
+  color: #1c6b7a;
+  font-size: 44px;
+}
+
+.signal-bars {
+  align-items: end;
+  height: 96px;
+}
+
+.signal-bars > div {
+  flex: 1;
+  min-width: 22px;
+  border-radius: 7px 7px 0 0;
+  background: linear-gradient(180deg, #d2674b, #1c7f76);
+}
+
+.toolbar {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px clamp(18px, 4vw, 56px) 12px;
+}
+
+.toolbar .MuiTypography-h2 {
+  font-size: clamp(1.45rem, 3vw, 2rem);
+}
+
+.metric-grid,
+.analytics-grid {
+  display: grid;
+  gap: 18px;
+  padding-inline: clamp(18px, 4vw, 56px);
+}
+
+.metric-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding-block: 12px 22px;
+}
+
+.analytics-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  padding-bottom: 42px;
+}
+
+.wide {
+  grid-column: 1 / -1;
+}
+
+.metric-card,
+.chart-panel,
+.insight-panel {
+  border: 1px solid #dce4df;
+  background: #ffffff;
+  box-shadow: 0 18px 45px rgba(23, 33, 38, 0.07);
+}
+
+.metric-card {
+  min-height: 178px;
+  padding: 20px;
+}
+
+.metric-card .MuiTypography-body2,
+.chart-panel .MuiTypography-body2,
+.insight-panel .MuiTypography-body2 {
+  color: #617079;
+}
+
+.metric-card .MuiTypography-h3 {
+  margin-top: 10px;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1;
+}
+
+.metric-card .MuiTypography-caption,
+.insight-row .MuiTypography-caption {
+  display: block;
+  margin-top: 8px;
+  color: #68777f;
+  line-height: 1.35;
+}
+
+.metric-icon,
+.panel-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #1c6b7a;
+  background: #d8eef2;
+}
+
+.metric-icon {
+  width: 42px;
+  height: 42px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+}
+
+.panel-icon {
+  flex: 0 0 auto;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+}
+
+.chart-panel,
+.insight-panel {
+  padding: 22px;
+}
+
+.chart-panel .MuiTypography-h3,
+.insight-panel .MuiTypography-h3 {
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+}
+
+.chart-frame {
+  width: 100%;
+  min-width: 0;
+  height: 330px;
+}
+
+.insight-panel {
+  min-height: 346px;
+}
+
+.insight-row {
+  display: grid;
+  grid-template-columns: 14px minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+  padding: 8px 0;
+}
+
+.insight-dot {
+  width: 12px;
+  height: 12px;
+  margin-top: 6px;
+  border-radius: 999px;
+}
+
+.recharts-default-tooltip {
+  color: #172126;
+}
+
+@media (max-width: 1100px) {
+  .metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .analytics-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .dashboard-hero {
+    grid-template-columns: 1fr;
+    padding-top: 28px;
+  }
+
+  .toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .toolbar .MuiToggleButtonGroup-root {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .toolbar .MuiToggleButton-root {
+    min-width: 0;
+  }
+
+  .metric-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-panel,
+  .insight-panel,
+  .metric-card,
+  .hero-panel {
+    padding: 18px;
+  }
+
+  .chart-frame {
+    height: 300px;
+  }
+}
